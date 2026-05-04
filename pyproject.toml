@@ -1,0 +1,5 @@
+[project]
+name = "chronoutils"
+version = "0.3.1"
+description = "Tiny timestamp helpers"
+requires-python = ">=3.11"
